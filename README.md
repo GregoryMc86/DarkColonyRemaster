@@ -14,11 +14,12 @@ Requirements:
 
 - Mac with Apple Silicon, macOS 14 or newer.
 - The original _Dark Colony_ PC game files (not included). On first launch the app offers two choices:
-  - **I have the game → Select My Game Folder…**: your installation folder, the original CD or a mounted ISO. Required:
+  - **I have the game → Select My Game Folder…**: your installation folder, a mounted ISO, or the game ZIP (or its folder). Required:
     `dc16.exe` (Classic January 1998 build), `ANIMATE`, `GAMESTAT`, `INTRFACE`, `SCENARIO`, `SPRITES`, `ANIM.DAT`,
     `PALETTE.GIF`; optional: `SOUND`, `MUSIC`, `AVI`, `ENCYCLO`, `MISSION`, `CURSOR`. Other `dc16.exe` builds may be rejected.
-  - **I don't have the game → Get the Game…**: opens [darkcolony.pl](https://www.darkcolony.pl/downloads.php?cat_id=5), a fan
-    site that hosts the game; download and install it yourself, then choose its folder.
+  - **I don't have the game → Get the Game…**: starts the ZIP download from
+    [github.com/endotermic/Dark-Colony](https://github.com/endotermic/Dark-Colony), a community repository that hosts the
+    original game files (Code → Download ZIP, about 500 MB); then choose the ZIP or its folder in the app.
 
   The data the game needs is copied once. 0.1 Beta is signed with a Developer ID but not notarized: on first open use
   System Settings → Privacy & Security → Open Anyway (once).
@@ -55,10 +56,11 @@ prezentacja: szerszy widok i zoom, płynna kamera, dynamiczne światło, teren H
 
 **Pobieranie 0.1 Beta:** [Releases](https://github.com/GregoryMc86/DarkColonyRemaster/releases). Wymagania: Mac z Apple Silicon,
 macOS 14 lub nowszy oraz pliki oryginalnej gry na PC. Przy pierwszym uruchomieniu: **Mam grę → Wskaż folder mojej gry…**
-(własna instalacja, płyta albo ISO; wymagane `dc16.exe` z wersji Classic ze stycznia 1998 r., `ANIMATE`, `GAMESTAT`,
+(własna instalacja, ISO albo ZIP z grą lub jego folder; wymagane `dc16.exe` z wersji Classic ze stycznia 1998 r., `ANIMATE`, `GAMESTAT`,
 `INTRFACE`, `SCENARIO`, `SPRITES`, `ANIM.DAT`, `PALETTE.GIF`; opcjonalne `SOUND`, `MUSIC`, `AVI`, `ENCYCLO`, `MISSION`,
-`CURSOR`) albo **Nie mam gry → Pobierz grę…** ([darkcolony.pl](https://www.darkcolony.pl/downloads.php?cat_id=5), strona
-fanów, na której jest gra; pobierz i zainstaluj ją samodzielnie). Potrzebne dane kopiują się raz. 0.1 Beta jest podpisana Developer ID, ale nie notaryzowana: przy pierwszym otwarciu
+`CURSOR`) albo **Nie mam gry → Pobierz grę…** (pobieranie ZIP z
+[github.com/endotermic/Dark-Colony](https://github.com/endotermic/Dark-Colony), repozytorium społeczności z oryginalnymi
+plikami gry, Code → Download ZIP, ok. 500 MB; potem wskaż ZIP albo jego folder). Potrzebne dane kopiują się raz. 0.1 Beta jest podpisana Developer ID, ale nie notaryzowana: przy pierwszym otwarciu
 Ustawienia systemowe → Prywatność i ochrona → Otwórz mimo to (raz). To wersja beta: błędy zgłaszaj w
 [Issues](https://github.com/GregoryMc86/DarkColonyRemaster/issues).
 
