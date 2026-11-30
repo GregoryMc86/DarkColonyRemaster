@@ -20,7 +20,8 @@ Requirements:
   - **I don't have the game → Get the Game…**: opens [darkcolony.pl](https://www.darkcolony.pl/downloads.php?cat_id=5), a fan
     site that hosts the game; download and install it yourself, then choose its folder.
 
-  The data the game needs is copied once.
+  The data the game needs is copied once. 0.1 Beta is signed with a Developer ID but not notarized: on first open use
+  System Settings → Privacy & Security → Open Anyway (once).
 
 It is a beta: bugs are expected. Please report them in [Issues](https://github.com/GregoryMc86/DarkColonyRemaster/issues).
 
@@ -57,7 +58,8 @@ macOS 14 lub nowszy oraz pliki oryginalnej gry na PC. Przy pierwszym uruchomieni
 (własna instalacja, płyta albo ISO; wymagane `dc16.exe` z wersji Classic ze stycznia 1998 r., `ANIMATE`, `GAMESTAT`,
 `INTRFACE`, `SCENARIO`, `SPRITES`, `ANIM.DAT`, `PALETTE.GIF`; opcjonalne `SOUND`, `MUSIC`, `AVI`, `ENCYCLO`, `MISSION`,
 `CURSOR`) albo **Nie mam gry → Pobierz grę…** ([darkcolony.pl](https://www.darkcolony.pl/downloads.php?cat_id=5), strona
-fanów, na której jest gra; pobierz i zainstaluj ją samodzielnie). Potrzebne dane kopiują się raz. To wersja beta: błędy zgłaszaj w
+fanów, na której jest gra; pobierz i zainstaluj ją samodzielnie). Potrzebne dane kopiują się raz. 0.1 Beta jest podpisana Developer ID, ale nie notaryzowana: przy pierwszym otwarciu
+Ustawienia systemowe → Prywatność i ochrona → Otwórz mimo to (raz). To wersja beta: błędy zgłaszaj w
 [Issues](https://github.com/GregoryMc86/DarkColonyRemaster/issues).
 
 Projekt fanowski, bez powiązań z twórcami, wydawcami i właścicielami praw do _Dark Colony_. Nie rozpowszechniamy plików ani zasobów
