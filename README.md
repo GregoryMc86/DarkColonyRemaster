@@ -18,6 +18,10 @@ Requirements:
 
 It is a beta: bugs are expected. Please report them in [Issues](https://github.com/GregoryMc86/DarkColonyRemaster/issues).
 
+## Support
+
+Dark Colony Remaster is free and made in my spare time. If you enjoy it and would like to see more remastered maps, buildings and units, you can support further development with a coffee: ☕ [buymeacoffee.com/gmac](https://buymeacoffee.com/gmac). Thank you!
+
 ## Disclaimer
 
 Non-commercial fan project, not affiliated with or endorsed by the original developers, publishers or rights holders of
@@ -43,3 +47,7 @@ aplikacja prosi o `dc16.exe` i raz kopiuje potrzebne dane. To wersja beta: błę
 
 Projekt fanowski, bez powiązań z twórcami, wydawcami i właścicielami praw do _Dark Colony_. Nie rozpowszechniamy plików ani zasobów
 oryginalnej gry. Znaki towarowe należą do ich właścicieli. Grafika HD terenu i interfejsu powstała od nowa na potrzeby projektu.
+
+### Wsparcie
+
+Dark Colony Remaster jest darmowy i powstaje po godzinach. Jeśli chcesz zobaczyć kolejne zremasterowane mapy, budynki i jednostki, możesz wesprzeć dalszy rozwój, stawiając mi kawę: ☕ [buymeacoffee.com/gmac](https://buymeacoffee.com/gmac). Dziękuję!
