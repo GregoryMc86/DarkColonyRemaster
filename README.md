@@ -18,6 +18,12 @@ Requirements:
 
 It is a beta: bugs are expected. Please report them in [Issues](https://github.com/GregoryMc86/DarkColonyRemaster/issues).
 
+## Roadmap
+
+Done in 0.1 Beta: campaigns, training, skirmish, ORIGINAL + REMASTER editions, smooth camera and zoom, dynamic lighting, HD terrain for missions 1–2 with animated water, 4K HD interface and text, F12 original/HD toggle.
+
+Next, in this order: HD desert campaign maps (12) → HD animated portraits → HD jungle maps (10) → HD Atlantis maps (5 + ALIEN05) → remastered building models → remastered unit models → HD skirmish and training maps. Plans, not release dates.
+
 ## Support
 
 Dark Colony Remaster is free and made in my spare time. If you enjoy it and would like to see more remastered maps, buildings and units, you can support further development with a coffee: ☕ [buymeacoffee.com/gmac](https://buymeacoffee.com/gmac). Thank you!
@@ -47,6 +53,12 @@ aplikacja prosi o `dc16.exe` i raz kopiuje potrzebne dane. To wersja beta: błę
 
 Projekt fanowski, bez powiązań z twórcami, wydawcami i właścicielami praw do _Dark Colony_. Nie rozpowszechniamy plików ani zasobów
 oryginalnej gry. Znaki towarowe należą do ich właścicieli. Grafika HD terenu i interfejsu powstała od nowa na potrzeby projektu.
+
+### Plany
+
+Zrobione w 0.1 Beta: kampanie, trening, potyczki, wersje ORIGINAL i REMASTER, płynna kamera i przybliżenie, dynamiczne światło, teren HD w misjach 1–2 z animowaną wodą, interfejs i tekst HD 4K, przełącznik F12.
+
+Dalej, w tej kolejności: mapy pustynne kampanii w HD (12) → animowane portrety w HD → mapy dżungli w HD (10) → mapy Atlantydy w HD (5 + ALIEN05) → modele budynków → modele jednostek → mapy potyczek i treningu w HD. To plany, nie terminy.
 
 ### Wsparcie
 
