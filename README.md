@@ -8,7 +8,7 @@ Website: https://gregorymc86.github.io/DarkColonyRemaster/
 
 ## Download: 0.1 Beta (macOS)
 
-Get `DarkColonyRemaster-0.1-beta-macOS-arm64.zip` from [Releases](https://github.com/GregoryMc86/DarkColonyRemaster/releases).
+**[⬇ Download Dark Colony Remaster 0.1 Beta for Mac (zip, 209 MB)](https://github.com/GregoryMc86/DarkColonyRemaster/releases/download/v0.1.0-beta/DarkColonyRemaster-0.1-beta-macOS-arm64.zip)** · [release notes](https://github.com/GregoryMc86/DarkColonyRemaster/releases)
 
 Requirements:
 
@@ -54,7 +54,7 @@ Niezależny projekt fanowski: natywny silnik macOS (C++20 + Metal, Apple Silicon
 wersje w jednej aplikacji: **ORIGINAL** (wierny wygląd i zachowanie gry z 1997 roku) i **REMASTER** (ta sama rozgrywka, nowoczesna
 prezentacja: szerszy widok i zoom, płynna kamera, dynamiczne światło, teren HD w misjach 1–2, interfejs HD 4x, F12 oryginał/HD).
 
-**Pobieranie 0.1 Beta:** [Releases](https://github.com/GregoryMc86/DarkColonyRemaster/releases). Wymagania: Mac z Apple Silicon,
+**[⬇ Pobierz Dark Colony Remaster 0.1 Beta na Maca (zip, 209 MB)](https://github.com/GregoryMc86/DarkColonyRemaster/releases/download/v0.1.0-beta/DarkColonyRemaster-0.1-beta-macOS-arm64.zip)** · [opis wydania](https://github.com/GregoryMc86/DarkColonyRemaster/releases). Wymagania: Mac z Apple Silicon,
 macOS 14 lub nowszy oraz pliki oryginalnej gry na PC. Przy pierwszym uruchomieniu: **Mam grę → Wskaż folder mojej gry…**
 (własna instalacja, ISO albo ZIP z grą lub jego folder; wymagane `dc16.exe` z wersji Classic ze stycznia 1998 r., `ANIMATE`, `GAMESTAT`,
 `INTRFACE`, `SCENARIO`, `SPRITES`, `ANIM.DAT`, `PALETTE.GIF`; opcjonalne `SOUND`, `MUSIC`, `AVI`, `ENCYCLO`, `MISSION`,
