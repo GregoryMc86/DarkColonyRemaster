@@ -6,7 +6,7 @@ wider view and zoom, smooth camera, dynamic lighting, HD terrain on campaign mis
 
 Website: https://gregorymc86.github.io/DarkColonyRemaster/
 
-## Download: 0.1 Beta (macOS)
+## Download: 0.1.1 Beta (macOS)
 
 **[⬇ Download Dark Colony Remaster 0.1.1 Beta for Mac (zip, 208 MB)](https://github.com/GregoryMc86/DarkColonyRemaster/releases/download/v0.1.1-beta/DarkColonyRemaster-0.1.1-beta-macOS-arm64.zip)** · [release notes](https://github.com/GregoryMc86/DarkColonyRemaster/releases)
 
@@ -21,14 +21,20 @@ Requirements:
     [github.com/endotermic/Dark-Colony](https://github.com/endotermic/Dark-Colony), a community repository that hosts the
     original game files (Code → Download ZIP, about 500 MB); then choose the ZIP or its folder in the app.
 
-  The data the game needs is copied once. 0.1 Beta is signed with a Developer ID but not notarized: on first open use
+  The data the game needs is copied once. 0.1.1 Beta is signed with a Developer ID but not notarized: on first open use
   System Settings → Privacy & Security → Open Anyway (once).
 
 It is a beta: bugs are expected. Please report them in [Issues](https://github.com/GregoryMc86/DarkColonyRemaster/issues).
 
+## What's new in 0.1.1 Beta
+
+- Security: saved games are fully validated when loaded; safer reading of game files (GIF, AVI, text tables, HD packs).
+- Fixed: napalm burn sound that kept playing after leaving a mission; a broken HD image no longer leaves a hole in the interface; a game folder dropped on the menu is imported properly; disc read errors during import show a message instead of closing the app; start camera on small maps.
+- Faster map loading with HD terrain.
+
 ## Roadmap
 
-Done in 0.1 Beta: campaigns, training, skirmish, ORIGINAL + REMASTER editions, smooth camera and zoom, dynamic lighting, HD terrain for missions 1–2 with animated water, 4K HD interface and text, F12 original/HD toggle.
+Done so far (0.1.1 Beta): campaigns, training, skirmish, ORIGINAL + REMASTER editions, smooth camera and zoom, dynamic lighting, HD terrain for missions 1–2 with animated water, 4K HD interface and text, F12 original/HD toggle.
 
 Next, in this order: HD desert campaign maps (12) → HD animated portraits → HD jungle maps (10) → HD Atlantis maps (5 + ALIEN05) → remastered building models → remastered unit models → HD skirmish and training maps. Plans, not release dates.
 
@@ -60,16 +66,22 @@ macOS 14 lub nowszy oraz pliki oryginalnej gry na PC. Przy pierwszym uruchomieni
 `INTRFACE`, `SCENARIO`, `SPRITES`, `ANIM.DAT`, `PALETTE.GIF`; opcjonalne `SOUND`, `MUSIC`, `AVI`, `ENCYCLO`, `MISSION`,
 `CURSOR`) albo **Nie mam gry → Pobierz grę…** (pobieranie ZIP z
 [github.com/endotermic/Dark-Colony](https://github.com/endotermic/Dark-Colony), repozytorium społeczności z oryginalnymi
-plikami gry, Code → Download ZIP, ok. 500 MB; potem wskaż ZIP albo jego folder). Potrzebne dane kopiują się raz. 0.1 Beta jest podpisana Developer ID, ale nie notaryzowana: przy pierwszym otwarciu
+plikami gry, Code → Download ZIP, ok. 500 MB; potem wskaż ZIP albo jego folder). Potrzebne dane kopiują się raz. 0.1.1 Beta jest podpisana Developer ID, ale nie notaryzowana: przy pierwszym otwarciu
 Ustawienia systemowe → Prywatność i ochrona → Otwórz mimo to (raz). To wersja beta: błędy zgłaszaj w
 [Issues](https://github.com/GregoryMc86/DarkColonyRemaster/issues).
 
 Projekt fanowski, bez powiązań z twórcami, wydawcami i właścicielami praw do _Dark Colony_. Nie rozpowszechniamy plików ani zasobów
 oryginalnej gry. Znaki towarowe należą do ich właścicieli. Grafika HD terenu i interfejsu powstała od nowa na potrzeby projektu.
 
+### Co nowego w 0.1.1 Beta
+
+- Bezpieczeństwo: zapisy gry są w pełni sprawdzane przy wczytaniu; bezpieczniejsze czytanie plików gry (GIF, AVI, tabele tekstowe, paczki HD).
+- Naprawione: dźwięk palenia napalmu grający po wyjściu z misji; uszkodzony obraz HD nie zostawia dziury w interfejsie; folder gry przeciągnięty na menu jest poprawnie importowany; błąd odczytu płyty przy imporcie pokazuje komunikat zamiast zamykać aplikację; kamera startowa na małych mapach.
+- Szybsze wczytywanie map z terenem HD.
+
 ### Plany
 
-Zrobione w 0.1 Beta: kampanie, trening, potyczki, wersje ORIGINAL i REMASTER, płynna kamera i przybliżenie, dynamiczne światło, teren HD w misjach 1–2 z animowaną wodą, interfejs i tekst HD 4K, przełącznik F12.
+Zrobione do tej pory (0.1.1 Beta): kampanie, trening, potyczki, wersje ORIGINAL i REMASTER, płynna kamera i przybliżenie, dynamiczne światło, teren HD w misjach 1–2 z animowaną wodą, interfejs i tekst HD 4K, przełącznik F12.
 
 Dalej, w tej kolejności: mapy pustynne kampanii w HD (12) → animowane portrety w HD → mapy dżungli w HD (10) → mapy Atlantydy w HD (5 + ALIEN05) → modele budynków → modele jednostek → mapy potyczek i treningu w HD. To plany, nie terminy.
 
